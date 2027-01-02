@@ -26,7 +26,6 @@ robotics, embedded systems and cyber-physical security.
 | Robotics | Control systems, sensing and system integration |
 
 ## Projects
-## Selected Engineering Projects
 
 ### AAIR-01 — Autonomous Agricultural Irrigation Rover
 
