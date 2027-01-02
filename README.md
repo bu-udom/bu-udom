@@ -26,12 +26,19 @@ robotics, embedded systems and cyber-physical security.
 | Robotics | Control systems, sensing and system integration |
 
 ## Projects
+## Selected Engineering Projects
 
 ### AAIR-01 — Autonomous Agricultural Irrigation Rover
-Development of a mobile robotic system for
+
+Undergraduate mechatronics engineering project focused on
 soil-moisture-based irrigation.
 
-Status: Prototype and retrospective documentation.
+- Mechanical design using SOLIDWORKS
+- Physical prototyping and system integration
+- Experimental testing and engineering documentation
+
+Status: Historical prototype and retrospective case study.
+Detailed project documentation is currently private.
 
 ## Professional Objective
 
